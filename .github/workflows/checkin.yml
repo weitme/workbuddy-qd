@@ -1,7 +1,7 @@
 # 工作流名称：在 GitHub Actions 界面中显示的名称1
 name: WorkBuddy 每日自动签到
 
-# 定义工作流的触发条件
+# 定义工作流的触发条件 20261230
 on:
   # 触发方式说明：目前只保留手动触发（workflow_dispatch）和定时触发（schedule）
   # 定时任务实际由宝塔面板通过调用 GitHub API 来触发，而非依赖 GitHub 自带的 cron 调度
